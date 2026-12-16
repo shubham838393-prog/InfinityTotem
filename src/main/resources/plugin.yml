@@ -1,0 +1,5 @@
+name: InfinityTotem
+version: 1.0.0
+main: com.example.infinitytotem.InfinityTotemPlugin
+api-version: '1.21'
+description: Lets players add the Infinity enchantment to Totems of Undying so they are never used up.
